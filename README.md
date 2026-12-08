@@ -15,6 +15,15 @@
 本工具反过来：**不维护模型，从你本来就在改的东西里推**。
 推不出来的（设计意图、为什么这么分）继续写散文，不硬造一份手维护的事实。
 
+## 安装
+
+```bash
+pip install docstate-arch     # 或 uv tool install docstate-arch
+docstate-arch --help
+```
+
+不装也能用：`python3 export_facts.py --root /path/to/project` 从源码直接跑——本仓库零依赖，只要 Python ≥ 3.11。
+
 ## 能从哪些源推
 
 | 源 | 推出什么 |
