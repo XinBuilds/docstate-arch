@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """把项目的部署配置、代码结构与 run 日志拍平成 docstate 的 architecture facts JSON。
 
-共享工具，放 lui-vault-external/tools/docstate-arch/（工程区代码，不进 vault）。
+独立仓库，放 ~/Projects/docstate-arch/（与 ~/Projects/docstate 同级，不进 vault）。
 用法：python3 export_facts.py --root <项目工程区目录> [--run <run-id>]
 输出：<root>/facts/architecture.json —— vault 里 Mermaid 生成块的唯一事实来源。
 退出码：0 导出成功；1 所有源都不可读（部分源缺失不退出，但写进 sources 标明原因）。
