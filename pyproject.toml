@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docstate-arch"
+version = "0.1.0"
+description = "Turn existing code and config into facts JSON for docstate architecture diagrams"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+docstate-arch = "export_facts:main"
+
+[tool.setuptools]
+py-modules = ["export_facts"]
+
+[tool.setuptools.packages.find]
+include = ["docstate_arch*"]
